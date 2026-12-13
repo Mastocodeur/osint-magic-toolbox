@@ -157,6 +157,8 @@ Le Pivot RS (Pivot de Réseaux Sociaux) est une technique d’investigation OSIN
 
 * [Name Check Up](https://namecheckup.com/)
 
+* [UserSearch](https://usersearch.com/) : Recherche de pseudonymes, d'adresses e-mail et de numéros de téléphone avec des sources de données premium intégrées dans une même plateforme. Certaines recherches de pseudonymes sont accessibles sans compte ; l'accès complet nécessite un compte et les données premium sont payantes.
+
 * L'ensemble des Réseaux Sociaux :
 	* Facebook
 	* X (anciennement Twitter)
